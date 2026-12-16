@@ -1,0 +1,321 @@
+,region,ltla20nm
+0,North East and Yorkshire,Hartlepool
+1,North East and Yorkshire,Middlesbrough
+2,North East and Yorkshire,Redcar and Cleveland
+3,North East and Yorkshire,Stockton-on-Tees
+4,North East and Yorkshire,Darlington
+5,North West,Halton
+6,North West,Warrington
+7,North West,Blackburn with Darwen
+8,North West,Blackpool
+9,North East and Yorkshire,"Kingston upon Hull, City of"
+10,North East and Yorkshire,East Riding of Yorkshire
+11,North East and Yorkshire,North East Lincolnshire
+12,North East and Yorkshire,North Lincolnshire
+13,North East and Yorkshire,York
+14,Midlands,Derby
+15,Midlands,Leicester
+16,Midlands,Rutland
+17,Midlands,Nottingham
+18,Midlands,"Herefordshire, County of"
+19,Midlands,Telford and Wrekin
+20,Midlands,Stoke-on-Trent
+21,South West,Bath and North East Somerset
+22,South West,"Bristol, City of"
+23,South West,North Somerset
+24,South West,South Gloucestershire
+25,South West,Plymouth
+26,South West,Torbay
+27,South West,Swindon
+28,East of England,Peterborough
+29,East of England,Luton
+30,East of England,Southend-on-Sea
+31,East of England,Thurrock
+32,South East,Medway
+33,South East,Bracknell Forest
+34,South East,West Berkshire
+35,South East,Reading
+36,South East,Slough
+37,South East,Windsor and Maidenhead
+38,South East,Wokingham
+39,East of England,Milton Keynes
+40,South East,Brighton and Hove
+41,South East,Portsmouth
+42,South East,Southampton
+43,South East,Isle of Wight
+44,North East and Yorkshire,County Durham
+45,North West,Cheshire East
+46,North West,Cheshire West and Chester
+47,Midlands,Shropshire
+48,South West,Cornwall
+49,South West,Isles of Scilly
+50,South West,Wiltshire
+51,East of England,Bedford
+52,East of England,Central Bedfordshire
+53,North East and Yorkshire,Northumberland
+54,South West,"Bournemouth, Christchurch and Poole"
+55,South West,Dorset
+56,South East,Buckinghamshire
+57,East of England,Cambridge
+58,East of England,East Cambridgeshire
+59,East of England,Fenland
+60,East of England,Huntingdonshire
+61,East of England,South Cambridgeshire
+62,North East and Yorkshire,Allerdale
+63,North West,Barrow-in-Furness
+64,North East and Yorkshire,Carlisle
+65,North East and Yorkshire,Copeland
+66,North East and Yorkshire,Eden
+67,North West,South Lakeland
+68,Midlands,Amber Valley
+69,Midlands,Bolsover
+70,Midlands,Chesterfield
+71,Midlands,Derbyshire Dales
+72,Midlands,Erewash
+73,Midlands,High Peak
+74,Midlands,North East Derbyshire
+75,Midlands,South Derbyshire
+76,South West,East Devon
+77,South West,Exeter
+78,South West,Mid Devon
+79,South West,North Devon
+80,South West,South Hams
+81,South West,Teignbridge
+82,South West,Torridge
+83,South West,West Devon
+84,South East,Eastbourne
+85,South East,Hastings
+86,South East,Lewes
+87,South East,Rother
+88,South East,Wealden
+89,East of England,Basildon
+90,East of England,Braintree
+91,East of England,Brentwood
+92,East of England,Castle Point
+93,East of England,Chelmsford
+94,East of England,Colchester
+95,East of England,Epping Forest
+96,East of England,Harlow
+97,East of England,Maldon
+98,East of England,Rochford
+99,East of England,Tendring
+100,East of England,Uttlesford
+101,South West,Cheltenham
+102,South West,Cotswold
+103,South West,Forest of Dean
+104,South West,Gloucester
+105,South West,Stroud
+106,South West,Tewkesbury
+107,South East,Basingstoke and Deane
+108,South East,East Hampshire
+109,South East,Eastleigh
+110,South East,Fareham
+111,South East,Gosport
+112,South East,Hart
+113,South East,Havant
+114,South East,New Forest
+115,South East,Rushmoor
+116,South East,Test Valley
+117,South East,Winchester
+118,East of England,Broxbourne
+119,East of England,Dacorum
+120,East of England,Hertsmere
+121,East of England,North Hertfordshire
+122,East of England,Three Rivers
+123,East of England,Watford
+124,South East,Ashford
+125,South East,Canterbury
+126,South East,Dartford
+127,South East,Dover
+128,South East,Gravesham
+129,South East,Maidstone
+130,South East,Sevenoaks
+131,South East,Folkestone and Hythe
+132,South East,Swale
+133,South East,Thanet
+134,South East,Tonbridge and Malling
+135,South East,Tunbridge Wells
+136,North West,Burnley
+137,North West,Chorley
+138,North West,Fylde
+139,North West,Hyndburn
+140,North West,Lancaster
+141,North West,Pendle
+142,North West,Preston
+143,North West,Ribble Valley
+144,North West,Rossendale
+145,North West,South Ribble
+146,North West,West Lancashire
+147,North West,Wyre
+148,Midlands,Blaby
+149,Midlands,Charnwood
+150,Midlands,Harborough
+151,Midlands,Hinckley and Bosworth
+152,Midlands,Melton
+153,Midlands,North West Leicestershire
+154,Midlands,Oadby and Wigston
+155,Midlands,Boston
+156,Midlands,East Lindsey
+157,Midlands,Lincoln
+158,Midlands,North Kesteven
+159,Midlands,South Holland
+160,Midlands,South Kesteven
+161,Midlands,West Lindsey
+162,East of England,Breckland
+163,East of England,Broadland
+164,East of England,Great Yarmouth
+165,East of England,King's Lynn and West Norfolk
+166,East of England,North Norfolk
+167,East of England,Norwich
+168,East of England,South Norfolk
+169,Midlands,Corby
+170,Midlands,Daventry
+171,Midlands,East Northamptonshire
+172,Midlands,Kettering
+173,Midlands,Northampton
+174,Midlands,South Northamptonshire
+175,Midlands,Wellingborough
+176,North East and Yorkshire,Craven
+177,North East and Yorkshire,Hambleton
+178,North East and Yorkshire,Harrogate
+179,North East and Yorkshire,Richmondshire
+180,North East and Yorkshire,Ryedale
+181,North East and Yorkshire,Scarborough
+182,North East and Yorkshire,Selby
+183,Midlands,Ashfield
+184,North East and Yorkshire,Bassetlaw
+185,Midlands,Broxtowe
+186,Midlands,Gedling
+187,Midlands,Mansfield
+188,Midlands,Newark and Sherwood
+189,Midlands,Rushcliffe
+190,South East,Cherwell
+191,South East,Oxford
+192,South East,South Oxfordshire
+193,South East,Vale of White Horse
+194,South East,West Oxfordshire
+195,South West,Mendip
+196,South West,Sedgemoor
+197,South West,South Somerset
+198,Midlands,Cannock Chase
+199,Midlands,East Staffordshire
+200,Midlands,Lichfield
+201,Midlands,Newcastle-under-Lyme
+202,Midlands,South Staffordshire
+203,Midlands,Stafford
+204,Midlands,Staffordshire Moorlands
+205,Midlands,Tamworth
+206,East of England,Babergh
+207,East of England,Ipswich
+208,East of England,Mid Suffolk
+209,South East,Elmbridge
+210,South East,Epsom and Ewell
+211,South East,Guildford
+212,South East,Mole Valley
+213,South East,Reigate and Banstead
+214,South East,Runnymede
+215,South East,Spelthorne
+216,South East,Surrey Heath
+217,South East,Tandridge
+218,South East,Waverley
+219,South East,Woking
+220,Midlands,North Warwickshire
+221,Midlands,Nuneaton and Bedworth
+222,Midlands,Rugby
+223,Midlands,Stratford-on-Avon
+224,Midlands,Warwick
+225,South East,Adur
+226,South East,Arun
+227,South East,Chichester
+228,South East,Crawley
+229,South East,Horsham
+230,South East,Mid Sussex
+231,South East,Worthing
+232,Midlands,Bromsgrove
+233,Midlands,Malvern Hills
+234,Midlands,Redditch
+235,Midlands,Worcester
+236,Midlands,Wychavon
+237,Midlands,Wyre Forest
+238,East of England,St Albans
+239,East of England,Welwyn Hatfield
+240,East of England,East Hertfordshire
+241,East of England,Stevenage
+242,East of England,East Suffolk
+243,East of England,West Suffolk
+244,South West,Somerset West and Taunton
+245,North West,Bolton
+246,North West,Bury
+247,North West,Manchester
+248,North West,Oldham
+249,North West,Rochdale
+250,North West,Salford
+251,North West,Stockport
+252,North West,Tameside
+253,North West,Trafford
+254,North West,Wigan
+255,North West,Knowsley
+256,North West,Liverpool
+257,North West,St. Helens
+258,North West,Sefton
+259,North West,Wirral
+260,North East and Yorkshire,Barnsley
+261,North East and Yorkshire,Doncaster
+262,North East and Yorkshire,Rotherham
+263,North East and Yorkshire,Sheffield
+264,North East and Yorkshire,Newcastle upon Tyne
+265,North East and Yorkshire,North Tyneside
+266,North East and Yorkshire,South Tyneside
+267,North East and Yorkshire,Sunderland
+268,Midlands,Birmingham
+269,Midlands,Coventry
+270,Midlands,Dudley
+271,Midlands,Sandwell
+272,Midlands,Solihull
+273,Midlands,Walsall
+274,Midlands,Wolverhampton
+275,North East and Yorkshire,Bradford
+276,North East and Yorkshire,Calderdale
+277,North East and Yorkshire,Kirklees
+278,North East and Yorkshire,Leeds
+279,North East and Yorkshire,Wakefield
+280,North East and Yorkshire,Gateshead
+281,London,City of London
+282,London,Barking and Dagenham
+283,London,Barnet
+284,London,Bexley
+285,London,Brent
+286,London,Bromley
+287,London,Camden
+288,London,Croydon
+289,London,Ealing
+290,London,Enfield
+291,London,Greenwich
+292,London,Hackney
+293,London,Hammersmith and Fulham
+294,London,Haringey
+295,London,Harrow
+296,London,Havering
+297,London,Hillingdon
+298,London,Hounslow
+299,London,Islington
+300,London,Kensington and Chelsea
+301,London,Kingston upon Thames
+302,London,Lambeth
+303,London,Lewisham
+304,London,Merton
+305,London,Newham
+306,London,Redbridge
+307,London,Richmond upon Thames
+308,London,Southwark
+309,London,Sutton
+310,London,Tower Hamlets
+311,London,Waltham Forest
+312,London,Wandsworth
+313,London,Westminster
+0,South East,Wycombe
+1,South East,South Bucks
+2,South East,Chiltern
+3,South East,Aylesbury Vale
+4,South West,Cornwall and Isles of Scilly
+5,London,Hackney and City of London
